@@ -23,3 +23,30 @@ I'm a Computer Science and Engineering student at **Nalla Malla Reddy Engineerin
 - 🤝 Open to internships, collaboration and learning opportunities.
 
 ---
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,cpp" />
+</p>
+
+### 🌐 Web Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css" />
+</p>
+
+### 🗄️ Database
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+</p>
+
+### 🔧 Tools & Development Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,docker" />
+</p>
